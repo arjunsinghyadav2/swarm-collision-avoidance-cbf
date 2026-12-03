@@ -1,0 +1,4 @@
+E0 all satellites hold             armed  21/ 32  Pc>=1e-4  11->  0  Pc>=1e-6  19->  3  dv_attr mean/med   22.2/  14.2 (pre   2.2) mm/s  dmin  115.8 m  reformed  21/ 21 t_ref med 13.7 h  err_end max    8.2 m  | baseline dv  31.7 mm/s err  3.5 m
+E1 only dodgers hold               armed  21/ 32  Pc>=1e-4  11->  0  Pc>=1e-6  19->  3  dv_attr mean/med   23.1/  18.1 (pre   4.8) mm/s  dmin  115.8 m  reformed  21/ 21 t_ref med 13.7 h  err_end max    8.5 m  | baseline dv  31.7 mm/s err  3.5 m
+E2 only dodgers, margin 1.5 sig    armed  21/ 32  Pc>=1e-4  11->  0  Pc>=1e-6  19->  3  dv_attr mean/med   23.4/  18.8 (pre   4.5) mm/s  dmin  115.8 m  reformed  21/ 21 t_ref med 13.7 h  err_end max    8.5 m  | baseline dv  31.7 mm/s err  3.5 m
+E3 only dodgers, return x100       armed  21/ 32  Pc>=1e-4  11->  1  Pc>=1e-6  19->  3  dv_attr mean/med   17.8/  11.5 (pre   4.0) mm/s  dmin  122.6 m  reformed  21/ 21 t_ref med 19.7 h  err_end max   10.0 m  | baseline dv  31.7 mm/s err  3.5 m

@@ -1,0 +1,11 @@
+hifi events 116 runs 696
+[Parallel(n_jobs=17)]: Using backend LokyBackend with 17 concurrent workers.
+[Parallel(n_jobs=17)]: Done  16 tasks      | elapsed:  1.4min
+[Parallel(n_jobs=17)]: Done 166 tasks      | elapsed: 12.5min
+[Parallel(n_jobs=17)]: Done 416 tasks      | elapsed: 30.0min
+[Parallel(n_jobs=17)]: Done 696 out of 696 | elapsed: 48.2min finished
+done in 2892 s
+none                   armed   0/116  known-CDM Pc>=1e-4:  47 >=1e-6:  76 | final-CDM Pc>=1e-4:  47 >=1e-6:  76 | dv/sat   32.5 mm/s dmin  126.5 m  Hmin nan slack d/s 0.0e+00/0.0e+00 qpfail 0
+independent            armed  71/116  known-CDM Pc>=1e-4:   0 >=1e-6:  15 | final-CDM Pc>=1e-4:   0 >=1e-6:  15 | dv/sat   44.3 mm/s dmin   94.8 m  Hmin -0.087 slack d/s 2.6e-05/0.0e+00 qpfail 0
+indep_nopair           armed  71/116  known-CDM Pc>=1e-4:   0 >=1e-6:  15 | final-CDM Pc>=1e-4:   0 >=1e-6:  15 | dv/sat   44.3 mm/s dmin   94.8 m  Hmin -0.087 slack d/s 2.6e-05/0.0e+00 qpfail 0
+rigid                  armed  71/116  known-CDM Pc>=1e-4:   0 >=1e-6:  15 | final-CDM Pc>=1e-4:   0 >=1e-6:  15 | dv/sat  124.6 mm/s dmin  126.8 m  Hmin -0.180 slack d/s 2.6e-05/0.0e+00 qpfail 0

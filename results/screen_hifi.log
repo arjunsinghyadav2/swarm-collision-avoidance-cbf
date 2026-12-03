@@ -1,0 +1,10 @@
+candidates 773
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done  10 tasks      | elapsed:  1.1min
+[Parallel(n_jobs=20)]: Done 160 tasks      | elapsed: 10.2min
+[Parallel(n_jobs=20)]: Done 410 tasks      | elapsed: 28.9min
+[Parallel(n_jobs=20)]: Done 773 out of 773 | elapsed: 53.2min finished
+hi-fi swarm peak Pc >= 0.0001: 116 of 773
+hi-fi swarm peak Pc >= 1e-05: 350 of 773
+hi-fi swarm peak Pc >= 1e-06: 675 of 773
+min slot separation over all candidates [m]: 119.34087102474854

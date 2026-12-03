@@ -1,0 +1,10 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+osqp>=1.0
+pymsis>=0.10
+joblib>=1.4
+matplotlib>=3.9
+imageio-ffmpeg>=0.5
+pillow>=10
+latex2mathml>=3.77

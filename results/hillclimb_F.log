@@ -1,0 +1,2 @@
+F0 stay armed until TCA            armed  21/ 32  Pc>=1e-4  11->  0  Pc>=1e-6  19->  2  dv_attr mean/med   23.8/  17.6 (pre   0.5) mm/s  dmin  115.8 m  reformed  21/ 21 t_ref med 14.0 h  err_end max    8.2 m  | baseline dv  31.7 mm/s err  3.5 m
+F1 disarm when alert clears        armed  21/ 32  Pc>=1e-4  11->  0  Pc>=1e-6  19->  3  dv_attr mean/med   22.2/  14.2 (pre   2.2) mm/s  dmin  115.8 m  reformed  21/ 21 t_ref med 13.7 h  err_end max    8.2 m  | baseline dv  31.7 mm/s err  3.5 m

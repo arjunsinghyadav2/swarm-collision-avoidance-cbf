@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw data: the CSV is larger than GitHub's 100 MB file limit, so the original ESA
+# archive (data/kelvins/train_data.zip) is tracked instead. Unzip it in place.
+data/kelvins/train_data.csv
+data/kelvins/test_data.csv
+
+# Caches that the scripts rebuild
+data/kelvins/events.pkl
+results/ref_cache/

@@ -1,0 +1,17 @@
+linear events 129 runs 1290
+[Parallel(n_jobs=8)]: Using backend LokyBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:  1.7min
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:  8.1min
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed: 18.8min
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed: 31.5min
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed: 46.9min
+[Parallel(n_jobs=8)]: Done 1290 out of 1290 | elapsed: 48.4min finished
+done in 2903 s
+none                   armed   0/129  known-CDM Pc>=1e-4:  60 >=1e-6:  96 | final-CDM Pc>=1e-4:  60 >=1e-6:  96 | dv/sat   32.1 mm/s dmin  126.6 m  Hmin nan slack d/s 0.0e+00/0.0e+00 qpfail 0
+independent            armed  87/129  known-CDM Pc>=1e-4:   0 >=1e-6:  20 | final-CDM Pc>=1e-4:   0 >=1e-6:  20 | dv/sat   45.6 mm/s dmin   77.1 m  Hmin -0.229 slack d/s 2.6e-05/0.0e+00 qpfail 0
+indep_nopair           armed  87/129  known-CDM Pc>=1e-4:   0 >=1e-6:  20 | final-CDM Pc>=1e-4:   0 >=1e-6:  20 | dv/sat   45.6 mm/s dmin   77.1 m  Hmin -0.229 slack d/s 2.6e-05/0.0e+00 qpfail 0
+rigid                  armed  87/129  known-CDM Pc>=1e-4:   0 >=1e-6:  20 | final-CDM Pc>=1e-4:   0 >=1e-6:  20 | dv/sat  120.9 mm/s dmin  126.6 m  Hmin -0.092 slack d/s 2.6e-05/0.0e+00 qpfail 0
+none_compact           armed   0/129  known-CDM Pc>=1e-4:  17 >=1e-6:  49 | final-CDM Pc>=1e-4:  17 >=1e-6:  49 | dv/sat   32.1 mm/s dmin   34.9 m  Hmin nan slack d/s 0.0e+00/0.0e+00 qpfail 0
+indep_compact          armed  34/129  known-CDM Pc>=1e-4:   1 >=1e-6:  24 | final-CDM Pc>=1e-4:   1 >=1e-6:  24 | dv/sat   45.6 mm/s dmin   30.0 m  Hmin -0.094 slack d/s 2.5e-05/2.8e-07 qpfail 0
+indep_compact_nopair   armed  34/129  known-CDM Pc>=1e-4:   1 >=1e-6:  24 | final-CDM Pc>=1e-4:   1 >=1e-6:  24 | dv/sat   44.8 mm/s dmin   22.7 m  Hmin -0.094 slack d/s 2.5e-05/0.0e+00 qpfail 0
+indep_disarm           armed  87/129  known-CDM Pc>=1e-4:   0 >=1e-6:  21 | final-CDM Pc>=1e-4:   0 >=1e-6:  21 | dv/sat   45.0 mm/s dmin   77.1 m  Hmin -0.229 slack d/s 2.6e-05/0.0e+00 qpfail 0
